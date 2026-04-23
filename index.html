@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Dish - Homemade Heart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="overflow-x-hidden bg-white">
+
+    <nav class="nav-glass flex justify-between items-center px-6 md:px-16 py-5 sticky top-0 z-50 bg-artisan-red text-white">
+        <div class="text-2xl font-black tracking-tighter">Artisan Dish</div>
+        <div class="hidden md:flex space-x-8 font-semibold">
+            <a href="#produk" class="hover:text-yellow-400">Products</a>
+            <a href="#about" class="hover:text-yellow-400">About Us</a>
+            <a href="#kontak" class="hover:text-yellow-400">Contact</a>
+            <a href="#testi" class="hover:text-yellow-400">Testimonial</a>
+            <a href="#crafting"class="hover:text-yellow-400">Crafting</a>
+        </div>
+        <div class="flex items-center space-x-4">
+            <button class="bg-yellow-400 text-red-700 px-6 py-2 rounded-full font-bold hover:bg-white transition-all duration-300 shadow-lg">
+                Order Now
+            </button>
+        </div>
+    </nav>
+
+    <section class="bg-artisan-red pt-20 pb-32 px-6 relative overflow-hidden">
+        <div class="container mx-auto text-center relative z-10">
+            <div data-aos="fade-down" data-aos-duration="1000">
+                <h1 class="text-white text-5xl md:text-8xl font-serif font-bold leading-tight">
+                    Artisan Soul, <br> 
+                    <span class="text-yellow-400 italic">Homemade Heart</span>
+                </h1>
+                <p class="text-white/80 max-w-xl mx-auto mt-6 text-lg">
+                    Experience the craft of authentic flavors. Every bite is a story of tradition and premium ingredients.
+                </p>
+            </div>
+
+            <div class="mt-12 relative inline-block group" data-aos="zoom-in" data-aos-delay="300">
+                <div class="hero-image-wrapper">
+                    <img src="./download (38).jpg" 
+                         alt="Premium Burger" 
+                         id="hero-img"
+                         class="w-72 md:w-[500px] rounded-full border-[12px] border-yellow-400 shadow-2xl transition-transform duration-500">
+                    
+                    <div class="absolute -top-6 -right-6 bg-yellow-400 text-red-700 w-24 h-24 rounded-full flex items-center justify-center font-bold text-center leading-tight shadow-xl animate-bounce border-4 border-red-600">
+                        BEST <br> SELLER
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+            <div class="absolute top-20 left-10 text-9xl text-white rotate-12">🍔</div>
+            <div class="absolute bottom-20 right-10 text-9xl text-white -rotate-12">🍕</div>
+        </div>
+    </section>
+
+    <div class="bg-black py-4 border-y-2 border-yellow-400">
+        <div class="marquee-container overflow-hidden whitespace-nowrap">
+            <div class="marquee-content inline-block text-yellow-400 font-black text-2xl uppercase tracking-widest">
+                FUN FLAVORS • SO TASTY • FAST & FRESH • HAPPY BITES • PREMIUM QUALITY • ARTISAN CHOICE •&nbsp;
+            </div>
+            <div class="marquee-content inline-block text-yellow-400 font-black text-2xl uppercase tracking-widest">
+                FUN FLAVORS • SO TASTY • FAST & FRESH • HAPPY BITES • PREMIUM QUALITY • ARTISAN CHOICE •&nbsp;
+            </div>
+        </div>
+    </div>
+
+   <section class="py-24 bg-artisan-cream px-6" id="crafting">
+        <div class="container mx-auto">
+            <h2 class="text-center text-4xl md:text-5xl font-bold mb-16 text-red-800" data-aos="fade-up">Crafting Perfection</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <span class="icon">🌿</span>
+                    <h3>Organic Ingredients</h3>
+                    <p>Handpicked from local farms to ensure the highest quality.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <span class="icon">🥣</span>
+                    <h3>Secret Dough</h3>
+                    <p>Our 48-hour fermentation process creates the perfect texture.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <span class="icon">🔥</span>
+                    <h3>Stone Baked</h3>
+                    <p>High-heat stone ovens for that authentic smokey crust.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <span class="icon">📦</span>
+                    <h3>Fast Delivery</h3>
+                    <p>Hot and fresh to your doorstep in under 30 minutes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#F5EFEB] py-16 px-6">
+        <div class="container mx-auto grid md:grid-cols-3 items-center gap-8">
+            <div class="text-left space-y-8">
+                <div>
+                    <h5 class="font-bold text-red-600 text-sm">Same Day Delivery</h5>
+                    <p class="text-xs text-gray-500">Fast delivery service to your door.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold text-red-600 text-sm">Online Order Anytime</h5>
+                    <p class="text-xs text-gray-500">Order from our mobile app easily.</p>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <img src="./beef.jpg" class="rounded-3xl rotate-6 shadow-2xl" alt="Dish">
+            </div>
+            <div class="text-right space-y-8">
+                <div>
+                    <h5 class="font-bold text-red-600 text-sm">Browse Daily Specialties</h5>
+                    <p class="text-xs text-gray-500">New menu items every single day.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold text-red-600 text-sm">Local Picks and Bakery</h5>
+                    <p class="text-xs text-gray-500">Support your local neighborhood farm.</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-10">
+            <button class="bg-artisan-red text-white px-8 py-2 rounded-lg text-xs font-bold">Get Started</button>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white" id="produk">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-2">Our Premium Food</h2>
+            <p class="text-gray-400 text-xs mb-10">Select from our signature handmade collections</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                <div class="relative group h-48 overflow-hidden rounded-xl">
+                    <img src="./salad.jpg" class="object-cover w-full h-full">
+                    <div class="absolute inset-0 bg-red-600/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition">
+                        <span class="text-white text-xs font-bold">Healthy Salad<br>Rp40.000</span>
+                    </div>
+                </div>
+                <div class="relative group h-48 overflow-hidden rounded-xl">
+                    <img src="./pizz.jpg" class="object-cover w-full h-full">
+                    <div class="absolute inset-0 bg-red-600/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition">
+                        <span class="text-white text-xs font-bold">Stone Pizza<br>Rp87.000</span>
+                    </div>
+                </div>
+                <div class="relative group h-48 overflow-hidden rounded-xl">
+                    <img src="./download (39).jpg" class="object-cover w-full h-full">
+                    <div class="absolute inset-0 bg-red-600/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition">
+                        <span class="text-white text-xs font-bold">Classic Burger<br>Rp53.000</span>
+                    </div>
+                </div>
+                <div class="relative group h-48 overflow-hidden rounded-xl">
+                    <img src="./download (40).jpg" class="object-cover w-full h-full">
+                    <div class="absolute inset-0 bg-red-600/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition">
+                        <span class="text-white text-xs font-bold">Grilled Steak<br>Rp78.700</span>
+                    </div>
+                </div>
+            </div>
+            <button class="mt-10 bg-artisan-red text-white px-10 py-3 rounded-lg text-xs font-bold">View All</button>
+        </div>
+    </section>
+
+    <section class="bg-artisan-red py-20 px-6" id="about">
+        <div class="container mx-auto grid md:grid-cols-2 items-center gap-12">
+            <div class="text-white text-left">
+                <h2 class="text-3xl font-serif mb-6">Behind the Brand <br> Artisan Dish Food</h2>
+                <p class="text-sm text-white/70 mb-8 max-w-md">Our journey started in a small home kitchen. We believe that good food comes from the heart and the best ingredients nature can provide.</p>
+                <div class="flex gap-4 mb-8">
+                    <div class="bg-yellow-400 text-red-800 p-4 rounded-xl text-center">
+                        <div class="font-bold">10+</div>
+                        <div class="text-[10px]">Years Exp</div>
+                    </div>
+                    <div class="bg-yellow-400 text-red-800 p-4 rounded-xl text-center">
+                        <div class="font-bold">50+</div>
+                        <div class="text-[10px]">Recipes</div>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-2xl text-black">
+                    <h5 class="font-bold text-sm mb-2">Our Promise</h5>
+                    <p class="text-[10px] text-gray-500">Always fresh, always handmade, and always delivered with a smile to your front door.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <img src="./1.jpg" class="rounded-2xl h-full object-cover">
+                <img src="./2.jpg" class="rounded-2xl h-full object-cover">
+                <img src="./3.jpg" class="rounded-2xl h-full object-cover col-span-2">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white overflow-hidden" id="testi">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-3xl font-bold mb-2">What Our Customers Say</h2>
+            <p class="text-gray-400 text-xs italic">Real stories from our beloved artisan community</p>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto h-[400px] flex items-center justify-center">
+            <div id="testimonial-container" class="relative w-full h-full flex items-center justify-center">
+                <div class="testimonial-card active-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-text">"Burgernya benar-benar luar biasa! Roti yang lembut berpadu dengan daging yang sangat juicy. Pengalaman makan terbaik minggu ini!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="./jeinne.jpg" class="w-12 h-12 rounded-full border-2 border-yellow-400">
+                        <div class="text-left">
+                            <h5 class="font-bold text-sm">Andini Putri</h5>
+                            <p class="text-[10px] text-gray-500">Food Blogger</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-text">"Sangat suka dengan konsep Artisan Dish. Bahan-bahannya terasa sangat segar dan pelayanannya sangat cepat. Pizza-nya wajib dicoba!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="./vanessa.jpg" class="w-12 h-12 rounded-full border-2 border-yellow-400">
+                        <div class="text-left">
+                            <h5 class="font-bold text-sm">Vanessa </h5>
+                            <p class="text-[10px] text-gray-500">Entrepreneur</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="quote-icon">“</div>
+                    <p class="testimonial-text">"Kualitas bintang lima dengan harga yang sangat masuk akal. Packaging-nya pun sangat rapi dan ramah lingkungan. Sukses terus!"</p>
+                    <div class="flex items-center gap-4">
+                        <img src="./aloura.jpg" class="w-12 h-12 rounded-full border-2 border-yellow-400">
+                        <div class="text-left">
+                            <h5 class="font-bold text-sm">Jessica Mila</h5>
+                            <p class="text-[10px] text-gray-500">Loyal Customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute -bottom-10 flex gap-2">
+                <div class="dot active-dot" onclick="showTestimonial(0)"></div>
+                <div class="dot" onclick="showTestimonial(1)"></div>
+                <div class="dot" onclick="showTestimonial(2)"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer class="bg-artisan-red pt-20 pb-6 border-t border-white/10" id="kontak">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-white text-7xl md:text-[150px] font-black opacity-10 tracking-tighter mb-10">Artisan Dish</h2>
+            <div class="grid md:grid-cols-4 text-left gap-8 mb-12">
+                <div>
+                    <h4 class="text-white font-bold mb-4 italic">Artisan Dish</h4>
+                    <p class="text-white/50 text-[10px]">Crafting homemade excellence since 2016. Every dish tells a story of passion.</p>
+                </div>
+                <div class="text-white/50 text-[10px] space-y-2">
+                    <h4 class="text-white font-bold text-sm">Services</h4>
+                    <p>Catering</p>
+                    <p>Delivery</p>
+                    <p>Bakery</p>
+                </div>
+                <div class="text-white/50 text-[10px] space-y-2">
+                    <h4 class="text-white font-bold text-sm">Company</h4>
+                    <p>About Us</p>
+                    <p>Careers</p>
+                    <p>Press</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-4">Stay Connected</h4>
+                    <div class="flex bg-white rounded-lg p-1">
+                        <input type="text" class="bg-transparent text-xs p-2 flex-1 outline-none" placeholder="Your Email">
+                        <button class="bg-yellow-400 px-4 rounded-md font-bold text-[10px]">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-white/30 text-[10px] pt-8 border-t border-white/10 flex justify-between items-center">
+    <span>© 2026 Artisan Dish. Homemade with Heart.</span>
+    
+    <div class="flex gap-6 items-center">
+        <a href="#https://www.instagram.com/iniiaayyyaa?igsh=MTVsZnNmNWJjNHJueA==" target="_self" class="hover:text-yellow-400 transition-colors duration-300 flex items-center gap-1">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+            <span class="hidden md:inline">Instagram</span>
+        </a>
+        <a href="#https://www.tiktok.com/@iniiayaabeneran?_r=1&_t=ZS-95lmqtuXspt" class="hover:text-yellow-400 transition-colors duration-300 flex items-center gap-1">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+            </svg>
+            <span class="hidden md:inline">TikTok</span>
+        </a>
+        <a href="#https://wa.me/qr/XAQPAAGNAUIWL1" class="hover:text-yellow-400 transition-colors duration-300 flex items-center gap-1">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span class="hidden md:inline">WhatsApp</span>
+        </a>
+    </div>
+</div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="script.js"></script>
+</body>
+</html>
